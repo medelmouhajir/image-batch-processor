@@ -1,0 +1,25 @@
+{
+  "name": "image-batch-processor",
+  "version": "2.0.0",
+  "license": "MIT",
+  "description": "Batch image resizer and compressor (OpenClaw-style skill)",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/integration.test.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.1",
+    "multer": "^1.4.5-lts.1",
+    "sharp": "^0.33.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "supertest": "^7.2.2"
+  }
+}
