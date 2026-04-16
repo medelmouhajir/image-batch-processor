@@ -2,6 +2,7 @@
   "name": "image-batch-processor",
   "version": "2.0.0",
   "license": "MIT",
+  "author": "Mohamed Amin ELMOUHAJIR",
   "description": "Batch image resizer and compressor (OpenClaw-style skill)",
   "main": "src/server.js",
   "engines": {

@@ -3,6 +3,7 @@
 Batch **resize**, **compress**, and **convert** images over HTTP: clients upload `multipart/form-data`, the service runs a **sharp** (libvips) pipeline, and responds with **`application/zip`** of processed files. Built with **Node.js** and **Express**.
 
 **Version:** 2.0.0 (see [package.json](package.json))  
+**Author:** Mohamed Amin ELMOUHAJIR  
 **Repository:** [github.com/medelmouhajir/image-batch-processor](https://github.com/medelmouhajir/image-batch-processor)
 
 ## Requirements
